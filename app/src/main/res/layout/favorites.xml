@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#151419" android:padding="8dp">
+    <FrameLayout android:id="@+id/gallery" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:contentDescription="打开灯箱" android:scaleType="fitCenter" />
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:textColor="#F7F1E5" android:gravity="center" android:textSize="13sp" android:text="在灯箱长按收藏照片" />
+    </FrameLayout>
+    <TextView android:id="@+id/shutter" android:layout_width="match_parent" android:layout_height="30dp"
+        android:gravity="center_vertical" android:fontFamily="monospace" android:textColor="#FFBC44"
+        android:textSize="12sp" android:text="FILM 400  ●  拍照" />
+</LinearLayout>

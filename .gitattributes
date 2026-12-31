@@ -1,0 +1,15 @@
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.java text eol=lf
+*.cpp text eol=lf
+*.mk text eol=lf
+*.cube text eol=lf
+*.jar binary
+*.so binary
+*.icc binary
+*.tar.gz binary
+# Preserve upstream notices and license headers as supplied.
+app/src/main/assets/notices/* -whitespace
+app/src/main/assets/looks/*.cube -whitespace

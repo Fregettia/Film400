@@ -1,0 +1,41 @@
+# Android Studio, Gradle and local SDK paths
+.idea/
+*.iml
+.gradle/
+.kotlin/
+local.properties
+build/
+.externalNativeBuild/
+.cxx/
+captures/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local credentials and signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+secrets.properties
+
+# Installers, test photos and camera exports
+*.apk
+*.aab
+*.apks
+*.idsig
+*.dng
+*.DNG
+*.heic
+*.heif
+*.tif
+*.tiff
+/samples/
+/exports/
+/work/
+/outputs/
